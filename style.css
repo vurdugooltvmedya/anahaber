@@ -1,0 +1,352 @@
+/* Genel */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+/* Logo */
+.logo img {
+  height: 50px;      /* Logonun boyutunu ayarlamak için */
+  width: auto;
+}
+
+/* Arama kutusu */
+.search input {
+  padding: 6px 12px;
+  border-radius: 3px;
+  border: none;
+  outline: none;
+  width: 220px;
+}
+
+/* Sağdaki butonlar */
+.topbar-right a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 14px;
+ }
+.topbar-right a:hover {
+  text-decoration: underline;  /* üstüne gelince altı çizili olur */
+
+}
+
+/* Alt beyaz kategori menüsü */
+.main-nav {
+  display: flex;
+  justify-content: center; /* Yatayda ortala */
+  gap: 15px;               /* Linkler arası boşluk */
+  flex-wrap: wrap;         /* Küçük ekranlarda alt satıra geçmesini sağlar */
+  background-color: white;
+  padding: 10px 20px;
+
+}
+
+.main-nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+  color: black;
+  font-size: 15px;
+}
+
+.main-nav a:hover {
+  color: #d60000;  /* Üzerine gelince kırmızıya dönsün */
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: black;         /* Normal renk */
+  padding: 5px 10px;
+  transition: background-color 0.3s, color 0.3s, transform 0.2s;
+  border-radius: 5px;
+}
+
+/* Kategori menüsü linklerine alt çizgi efekti */
+.main-nav a {
+  text-decoration: none;
+  color: black;
+  padding: 5px 10px;
+  transition: background-color 0.3s, color 0.3s, transform 0.2s, box-shadow 0.3s;
+  border-radius: 5px;
+  position: relative;
+}
+
+/* Hover efekti */
+.main-nav a:hover {
+  background-color: red;
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Hafif gölge efekti */
+}
+
+/* Alt çizgi animasyonu */
+.main-nav a::after {
+  content: "";
+  display: block;
+  height: 2px;
+  width: 0;
+  background: white;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.main-nav a:hover::after {
+  width: 100%; /* Hover ile alt çizgi tam genişlik */
+}
+
+/* Üst barın gölge efekti */
+.topbar {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+.news-card:hover {
+  transform: scale(1.05); /* Hafif büyüme */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2); /* Gölge efekti */
+}
+
+.side-bar {
+  position: fixed;
+  top: 60px;              /* üst bar yüksekliği kadar boşluk */
+  bottom: 0;              /* en alta kadar insin */
+  width: 40px;            /* çizgi genişliği */
+  background-color: red;  /* çizgi rengi */
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  writing-mode: vertical-rl;   /* yazıyı dikey yapar */
+  text-orientation: upright;   /* harfler düzgün dursun */
+  display: flex;
+  justify-content: center;     /* ortadan hizala */
+  align-items: center;
+  z-index: 1000;
+}
+
+.side-bar.left {
+  left: 0;
+}
+
+.side-bar.right {
+  right: 0;
+}
+
+.site-footer {
+  background-color: #222;
+  color: #ddd;
+  padding: 40px 20px 20px;
+  margin-top: 40px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-container div {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+
+.footer-container h3,
+.footer-container h4 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-container p,
+.footer-container a {
+  font-size: 14px;
+  color: #ddd;
+  text-decoration: none;
+}
+
+.footer-container a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #444;
+  margin-top: 20px;
+  padding-top: 10px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+}
+.page-space {
+  padding: 150px 0;  /* üst-alt boşluk */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #555;
+  background: #f9f9f9;
+  margin-top: 30px;
+  border-top: 2px solid #eee;
+  border-bottom: 2px solid #eee;
+}
+
+.footer-social {
+  margin-top: 15px;
+}
+
+.footer-social h4 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-social a {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  color: #ddd;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-social a img {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+
+.footer-social a img {
+  width: 25px;
+  height: 25px;
+  margin-right: 8px;
+  object-fit: contain;
+}
+
+}
+
+.footer-social a:hover {
+  color: #fff;
+}
+
+/* Menü ikonu */
+.menu-toggle {
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+  display: none; /* sadece küçük ekranlarda gösterilecek */
+  margin-left: 15px;
+}
+
+/* Menü gizli olacak, hamburger tıklanınca açılacak */
+.main-nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* küçük ekran için */
+@media (max-width: 768px) {
+  .main-nav {
+    display: none;              /* varsayılan: gizli */
+    flex-direction: column;
+    background: white;
+    position: absolute;
+    top: 60px;                  /* üst kırmızı barın altından başlasın */
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  }
+
+  .main-nav.show {
+    display: flex;              /* açılınca görünsün */
+  }
+
+  .menu-toggle {
+    display: block;             /* hamburgeri göster */
+  }
+}
+
+.page-space {
+  min-height: calc(100vh - 60px -  /* üst bar yüksekliği */
+                   200px - /* tahmini haberler bölümü yüksekliği */
+                   100px); /* footer tahmini yüksekliği */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #555;
+  background: #f9f9f9;
+  border-top: 2px solid #eee;
+  border-bottom: 2px solid #eee;
+}
+
+}
+/* style.css */
+header {
+  position: relative;
+  height: 100px;
+  background: linear-gradient(90deg, #2c3e50, #8e44ad);
+  padding: 10px 20px;
+}
+
+.logo {
+  position: absolute;
+  left: 20px;
+  top: 10px;
+  height: 60px;
+}
+
+.search {
+  position: absolute;
+  left: 50%;
+  top: 20px;
+  transform: translateX(-50%);
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+}
+
+.hamburger {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.dropdown a {
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #2c3e50;
+  display: block;
+}
+
+.dropdown a:hover {
+  background-color: #eee;
+}
+
+
+
+
+
+
